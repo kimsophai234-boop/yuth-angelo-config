@@ -12,7 +12,7 @@
       "name": "MAY IC",
       "hwid": "D80D-D81F-DF17-D145",
       "active": true,
-      "expire": "2090-12-31"
+      "expire": "false"
     },
     "USER-002": {
       "name": "Client 02",
