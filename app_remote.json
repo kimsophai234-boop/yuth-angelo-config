@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "app_version": "1.0",
   "force_message_km": "កម្មវិធីត្រូវបានបិទបណ្តោះអាសន្ន។ សូមទាក់ទង @YUTHANGELO។",
   "force_message_en": "This application is currently disabled. Contact @YUTHANGELO.",
