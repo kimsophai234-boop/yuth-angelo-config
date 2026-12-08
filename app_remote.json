@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "app_version": "1.0",
+  "force_message_km": "កម្មវិធីត្រូវបានបិទបណ្តោះអាសន្ន។ សូមទាក់ទង @YUTHANGELO។",
+  "force_message_en": "This application is currently disabled. Contact @YUTHANGELO.",
+  "ui_banner_km": "✨ UI ថ្មី Update រួចរាល់ — ប្រើប្រាស់បានដោយសេរី!",
+  "ui_banner_en": "✨ UI Updated — Ready to use!",
+  "update_exe_url": "",
+  "auto_download_update": false
+}
