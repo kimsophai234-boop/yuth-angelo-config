@@ -1,10 +1,24 @@
 {
   "enabled": true,
-  "app_version": "1.0",
+  "app_version": "1.1",
   "force_message_km": "កម្មវិធីត្រូវបានបិទបណ្តោះអាសន្ន។ សូមទាក់ទង @YUTHANGELO។",
   "force_message_en": "This application is currently disabled. Contact @YUTHANGELO.",
-  "ui_banner_km": "✨ UI ថ្មី Update រួចរាល់ — ប្រើប្រាស់បានដោយសេរី!",
-  "ui_banner_en": "✨ UI Updated — Ready to use!",
+  "ui_banner_km": "✨ YuTh AnGeLo Tool v1.1 – រួចរាល់សម្រាប់ប្រើប្រាស់!",
+  "ui_banner_en": "✨ YuTh AnGeLo Tool v1.1 – Ready to use!",
   "update_exe_url": "",
-  "auto_download_update": false
+  "auto_download_update": false,
+  "users": {
+    "USER-001": {
+      "name": "Device 1",
+      "hwid": "PUT-DEVICE-1-HWID-HERE",
+      "active": true,
+      "expire": "2099-12-31"
+    },
+    "USER-002": {
+      "name": "Device 2",
+      "hwid": "PUT-DEVICE-2-HWID-HERE",
+      "active": true,
+      "expire": "2099-12-31"
+    }
+  }
 }
