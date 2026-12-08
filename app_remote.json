@@ -8,15 +8,603 @@
   "force_message_km": "កម្មវិធីនេះត្រូវបានបិទមិនឱ្យប្រើប្រាស់បណ្តោះអាសន្ន។ សូមទាក់ទង @YUTHANGELO។",
   "force_message_en": "This tool is currently disabled. Please contact @YUTHANGELO.",
   "users": {
-    "MAYIC": {
-      "name": "MAYIC",
-      "hwid": "D80D-D81F-DF17-D145",
-      "active": false,
+    "USER-001": {
+      "name": "Client 01",
+      "hwid": "",
+      "active": true,
       "expire": "2027-12-31"
     },
     "USER-002": {
       "name": "Client 02",
-      "hwid": "D80D-D81F-DF17-D145",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-003": {
+      "name": "Client 03",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-004": {
+      "name": "Client 04",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-005": {
+      "name": "Client 05",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-006": {
+      "name": "Client 06",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-007": {
+      "name": "Client 07",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-008": {
+      "name": "Client 08",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-009": {
+      "name": "Client 09",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-010": {
+      "name": "Client 10",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-011": {
+      "name": "Client 11",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-012": {
+      "name": "Client 12",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-013": {
+      "name": "Client 13",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-014": {
+      "name": "Client 14",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-015": {
+      "name": "Client 15",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-016": {
+      "name": "Client 16",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-017": {
+      "name": "Client 17",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-018": {
+      "name": "Client 18",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-019": {
+      "name": "Client 19",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-020": {
+      "name": "Client 20",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-021": {
+      "name": "Client 21",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-022": {
+      "name": "Client 22",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-023": {
+      "name": "Client 23",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-024": {
+      "name": "Client 24",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-025": {
+      "name": "Client 25",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-026": {
+      "name": "Client 26",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-027": {
+      "name": "Client 27",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-028": {
+      "name": "Client 28",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-029": {
+      "name": "Client 29",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-030": {
+      "name": "Client 30",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-031": {
+      "name": "Client 31",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-032": {
+      "name": "Client 32",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-033": {
+      "name": "Client 33",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-034": {
+      "name": "Client 34",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-035": {
+      "name": "Client 35",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-036": {
+      "name": "Client 36",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-037": {
+      "name": "Client 37",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-038": {
+      "name": "Client 38",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-039": {
+      "name": "Client 39",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-040": {
+      "name": "Client 40",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-041": {
+      "name": "Client 41",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-042": {
+      "name": "Client 42",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-043": {
+      "name": "Client 43",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-044": {
+      "name": "Client 44",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-045": {
+      "name": "Client 45",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-046": {
+      "name": "Client 46",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-047": {
+      "name": "Client 47",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-048": {
+      "name": "Client 48",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-049": {
+      "name": "Client 49",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-050": {
+      "name": "Client 50",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-051": {
+      "name": "Client 51",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-052": {
+      "name": "Client 52",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-053": {
+      "name": "Client 53",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-054": {
+      "name": "Client 54",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-055": {
+      "name": "Client 55",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-056": {
+      "name": "Client 56",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-057": {
+      "name": "Client 57",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-058": {
+      "name": "Client 58",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-059": {
+      "name": "Client 59",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-060": {
+      "name": "Client 60",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-061": {
+      "name": "Client 61",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-062": {
+      "name": "Client 62",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-063": {
+      "name": "Client 63",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-064": {
+      "name": "Client 64",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-065": {
+      "name": "Client 65",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-066": {
+      "name": "Client 66",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-067": {
+      "name": "Client 67",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-068": {
+      "name": "Client 68",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-069": {
+      "name": "Client 69",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-070": {
+      "name": "Client 70",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-071": {
+      "name": "Client 71",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-072": {
+      "name": "Client 72",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-073": {
+      "name": "Client 73",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-074": {
+      "name": "Client 74",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-075": {
+      "name": "Client 75",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-076": {
+      "name": "Client 76",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-077": {
+      "name": "Client 77",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-078": {
+      "name": "Client 78",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-079": {
+      "name": "Client 79",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-080": {
+      "name": "Client 80",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-081": {
+      "name": "Client 81",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-082": {
+      "name": "Client 82",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-083": {
+      "name": "Client 83",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-084": {
+      "name": "Client 84",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-085": {
+      "name": "Client 85",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-086": {
+      "name": "Client 86",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-087": {
+      "name": "Client 87",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-088": {
+      "name": "Client 88",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-089": {
+      "name": "Client 89",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-090": {
+      "name": "Client 90",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-091": {
+      "name": "Client 91",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-092": {
+      "name": "Client 92",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-093": {
+      "name": "Client 93",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-094": {
+      "name": "Client 94",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-095": {
+      "name": "Client 95",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-096": {
+      "name": "Client 96",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-097": {
+      "name": "Client 97",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-098": {
+      "name": "Client 98",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-099": {
+      "name": "Client 99",
+      "hwid": "",
+      "active": true,
+      "expire": "2027-12-31"
+    },
+    "USER-100": {
+      "name": "Client 100",
+      "hwid": "",
       "active": true,
       "expire": "2027-12-31"
     }
