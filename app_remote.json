@@ -20,11 +20,11 @@
       "active": true,
       "expire": "2030-12-31"
     },
-    "USER-003": {
-      "name": "Client 03",
-      "hwid": "",
+    "Reach": {
+      "name": "Reach",
+      "hwid": "E59F-1986-CADC-220B",
       "active": true,
-      "expire": "2027-12-31"
+      "expire": "2090-12-31"
     },
     "USER-004": {
       "name": "Client 04",
