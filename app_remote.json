@@ -26,9 +26,9 @@
       "active": true,
       "expire": "2090-12-31"
     },
-    "USER-004": {
-      "name": "Client 04",
-      "hwid": "",
+    "MAYIC": {
+      "name": "MAYIC",
+      "hwid": "B0F0-4A86-AF1F-A37C",
       "active": true,
       "expire": "2027-12-31"
     },
