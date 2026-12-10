@@ -32,11 +32,11 @@
       "active": true,
       "expire": "2090-12-31"
     },
-    "USER-005": {
-      "name": "Client 05",
-      "hwid": "",
+    "Tra": {
+      "name": "Tra",
+      "hwid": "8BB6-49C0-85B7-7B29",
       "active": true,
-      "expire": "2027-12-31"
+      "expire": "3000-12-31"
     },
     "USER-006": {
       "name": "Client 06",
