@@ -38,11 +38,11 @@
       "active": true,
       "expire": "3000-12-31"
     },
-    "USER-006": {
-      "name": "Client 06",
-      "hwid": "",
+    "DeeDear": {
+      "name": "DeeDear",
+      "hwid": "4619-B482-CB1D-2ADE",
       "active": true,
-      "expire": "2027-12-31"
+      "expire": "9999-12-31"
     },
     "USER-007": {
       "name": "Client 07",
