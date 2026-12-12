@@ -44,11 +44,11 @@
       "active": true,
       "expire": "9999-12-31"
     },
-    "USER-007": {
-      "name": "Client 07",
-      "hwid": "",
+    "LeapRemix": {
+      "LeapRemix": "Client 07",
+      "hwid": "6F70-E7A7-CE9F-A27E",
       "active": true,
-      "expire": "2027-12-31"
+      "expire": "2090-12-31"
     },
     "USER-008": {
       "name": "Client 08",
